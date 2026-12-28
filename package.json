@@ -1,0 +1,38 @@
+{
+  "name": "xhs-data-platform-select",
+  "version": "1.0.2",
+  "description": "小红书平台选型怎么做？面向小红书运营与数据负责人的数据平台选型与预算顾问 Skill。覆盖小红书运营中的数据平台、选型对比、数据分析工具、第三方平台、选型预算、工具评估等高频问题；",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "xhs-data-platform-select",
+    "plugin_name": "小红书数据平台选型与预算顾问",
+    "skill_id": "xhs-data-platform-select",
+    "skill_name": "小红书数据平台选型与预算顾问",
+    "task_label": "平台选型"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "小红书",
+    "小红书运营",
+    "种草",
+    "笔记",
+    "私域运营",
+    "xiaohongshu",
+    "rednote",
+    "xhs",
+    "数据平台",
+    "选型对比",
+    "分析工具",
+    "第三方数据",
+    "选型预算"
+  ]
+}
